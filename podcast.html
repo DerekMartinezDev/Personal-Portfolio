@@ -1,24 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Undercurrent Podcast | Derek Martinez</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
+        body {
+            min-height: 100vh;
+            margin: 0;
+            padding: 48px 20px;
+            color: aliceblue;
+            background: #101010;
+            font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+        }
 
-<style>
+        body::before {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            background: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.86)),
+                url("Official Podcast Page Background.png") center / cover no-repeat;
+            content: "";
+        }
 
-img {
-    position: fixed;
-    inset: 0;
-    left: 0;
-    top: 0;
-    transform: none;
-    height: 100vh;
-    width: 100vw;
-    object-fit: cover;
-      opacity: 1.0;
-    mix-blend-mode:multiply;
-    filter: brightness(100%);
-    z-index: -1;
-}
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 32px;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 16px;
+            background: rgba(20, 20, 20, 0.82);
+        }
 
+        h1 {
+            margin-top: 0;
+            color: white;
+        }
 
-</style>
+        p,
+        li {
+            font-size: 18px;
+            line-height: 1.6;
+        }
 
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 16px;
+            border: 1px solid powderblue;
+            border-radius: 8px;
+            color: #bcdcff;
+            text-decoration: none;
+        }
 
-<img src="Official Podcast Page Background.png">
+        a:hover {
+            color: white;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 24px 12px;
+            }
+
+            main {
+                padding: 24px 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Undercurrent Podcast</h1>
+        <p>
+            What began as an idea grew into a podcast series published on
+            YouTube. I host the show and help bring each episode from an initial
+            topic to a finished production.
+        </p>
+
+        <h2>My role</h2>
+        <ul>
+            <li>Develop topics and plan episode content</li>
+            <li>Coordinate recording sessions and host episodes</li>
+            <li>Edit audio and video, and create visuals and motion graphics</li>
+            <li>Manage production from planning through publication</li>
+        </ul>
+
+        <p>
+            Working on the podcast has helped me grow my communication,
+            creative production, and project management skills.
+        </p>
+
+        <a href="index.html#Projects">Back to Projects</a>
+    </main>
+</body>
+</html>
