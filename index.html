@@ -148,6 +148,77 @@ img {
     font-size: 20;
 }
 
+.project-card {
+    width: min(720px, calc(100% - 40px));
+    margin: 0 auto 100px;
+    padding: 36px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 18px;
+    background:
+        linear-gradient(rgba(11, 11, 11, 0.82), rgba(11, 11, 11, 0.82)),
+        url("Official Podcast Page Background.png") center / cover;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    display: block;
+    box-sizing: border-box;
+    color: white;
+    text-align: left;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(188, 220, 255, 0.8);
+    box-shadow: 0 22px 48px rgba(0, 0, 0, 0.45);
+    text-shadow: none;
+}
+
+.project-card h3 {
+    margin: 0 0 18px;
+    opacity: 1;
+    animation: none;
+    font-size: 38px;
+    text-align: left;
+}
+
+.project-card p {
+    margin: 0 0 24px;
+    max-width: none;
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: left;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.project-card h4 {
+    margin: 0 0 14px;
+    font-size: 18px;
+    color: #bcdcff;
+}
+
+.project-card ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+}
+
+.project-card li {
+    display: inline-block;
+    margin: 0;
+    padding: 8px 12px;
+    border: 1px solid rgba(188, 220, 255, 0.35);
+    border-radius: 999px;
+    background: rgba(188, 220, 255, 0.08);
+    font-size: 16px;
+    list-style: none;
+}
+
+.project-card .card-link {
+    display: inline-block;
+    margin: 24px 0 0;
+    color: #bcdcff;
+    font-size: 20px;
+}
 
           
 
@@ -370,53 +441,22 @@ Beyond technology, I serve as a Student Council Parliamentarian and podcast host
 
 <br><br>
 
-
-
-            
-
-
-<h3>
-     Undercurrent Podcast
-</h3>
-
-<p>
-    
-</p>
-<br><br>
-<br><br>
-<br><br>
-
-<h3>
-    Skills Used:
-</h3>
-
-<ul>
-<p>
-    <li> Podcast Hosting</li>
-</p>
-<br>
-<p>
-    <li> Audio Editing</li>
-</p>
-<br>
-<p>
-    <li> Video Production</li>
-</p>
-<br>
-<p>
-    <li> Motion Graphics</li>
-</p>
-<br>
-<p>
-    <li> Content Planning</li>
-</p>
-</ul>
-
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
+<a class="project-card" href="podcast.html" aria-label="Visit the Undercurrent Podcast page">
+    <h3>Undercurrent Podcast</h3>
+    <p>
+        Podcast hosting project focused on thoughtful conversations, media production,
+        audio editing, and engaging visual content.
+    </p>
+    <h4>Skills Used</h4>
+    <ul>
+        <li>Podcast Hosting</li>
+        <li>Audio Editing</li>
+        <li>Video Production</li>
+        <li>Motion Graphics</li>
+        <li>Content Planning</li>
+    </ul>
+    <span class="card-link">Visit Podcast Page &rarr;</span>
+</a>
 
 <h3>
     Personal Portfolio Website
